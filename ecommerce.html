@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>TrekVN Gear - Thiết bị Trekking & Cắm trại</title>
+        <!-- Bootstrap 3.3.7 -->
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+            integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+            crossorigin="anonymous">
+        <!-- Optional theme -->
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css"
+            integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp"
+            crossorigin="anonymous">
+        <!-- CSS thư viện bootstrap-star-rating v4.1.2 + Theme krajee-svg -->
+        <link
+            href="https://cdn.jsdelivr.net/gh/kartik-v/bootstrap-star-rating@4.1.2/css/star-rating.min.css"
+            media="all" rel="stylesheet" type="text/css" />
+        <link
+            href="https://cdn.jsdelivr.net/gh/kartik-v/bootstrap-star-rating@4.1.2/themes/krajee-svg/theme.css"
+            media="all" rel="stylesheet" type="text/css" />
+        <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+        <!-- Liên kết tới file CSS riêng của dự án -->
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-default">
+            <div class="container-fluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed"
+                        data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1"
+                        aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="ecommerce.html">
+                        <strong><i class="glyphicon glyphicon-tent"></i> TrekVN
+                            Gear</strong>
+                    </a>
+                </div>
+
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse"
+                    id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li class="active"><a href="ecommerce.html">Trang chủ
+                                <span
+                                    class="sr-only">(current)</span></a></li>
+                        <li><a href="ecommerce-detail.html?id=1">Chi tiết
+                                SP</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle"
+                                data-toggle="dropdown" role="button"
+                                aria-haspopup="true"
+                                aria-expanded="false">Danh mục <span
+                                    class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">Lều cắm trại</a></li>
+                                <li><a href="#">Balo leo núi</a></li>
+                                <li><a href="#">Giày Trekking</a></li>
+                                <li role="separator" class="divider"></li>
+                                <li><a href="#">Túi ngủ & Đèn pin</a></li>
+                                <li role="separator" class="divider"></li>
+                                <li><a href="#">Bếp & Dụng cụ dã ngoại</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Show search textbox in Mobile size -->
+                    <form class="visible-xs-inline-block"
+                        style="margin-top:10px">
+                        <div class="form-group">
+                            <input type="text" class="form-control"
+                                placeholder="Tìm lều, balo, giày...">
+                        </div>
+                    </form>
+
+                    <!-- Hide search textbox in Mobile size -->
+                    <form class="navbar-form navbar-left hidden-xs">
+                        <div class="form-group">
+                            <input type="text" class="form-control"
+                                placeholder="Tìm lều, balo, giày...">
+                        </div>
+                        <button type="submit"
+                            class="btn btn-default">Tìm kiếm</button>
+                    </form>
+                    <ul class="nav navbar-nav navbar-right">
+                        <li>
+                            <a href="ecommerce-status.html">
+                                <span class="badge pull-right">4</span>
+                                <i
+                                    class="glyphicon glyphicon-shopping-cart"></i>
+                            </a>
+                        </li>
+                        <li><a href="ecommerce-status.html"><i
+                                    class="glyphicon glyphicon-user"></i></a></li>
+                        <li><a href="#" data-toggle="modal"
+                                data-target="#myModal">Đăng nhập</a></li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+
+        <!-- SLIDER -->
+        <div id="carousel-example-generic" class="carousel slide"
+            data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#carousel-example-generic" data-slide-to="0"
+                    class="active"></li>
+                <li data-target="#carousel-example-generic"
+                    data-slide-to="1"></li>
+                <li data-target="#carousel-example-generic"
+                    data-slide-to="2"></li>
+            </ol>
+
+            <div class="carousel-inner" role="listbox">
+                <div class="item active">
+                    <img
+                        src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1120&h=350&q=80"
+                        alt="Banner Trekking 1">
+                    <div class="carousel-caption">
+                        <h3>Chinh Phục Mọi Cung Đường Trekking</h3>
+                        <p>Ưu đãi giảm đến 20% cho trọn bộ lều cắm trại và balo
+                            trợ lực</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img
+                        src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1120&h=350&q=80"
+                        alt="Banner Trekking 2">
+                    <div class="carousel-caption">
+                        <h3>Trang Bị Cắm Trại Siêu Nhẹ</h3>
+                        <p>Đồng hành cùng bạn trên những hành trình Tà Năng -
+                            Phan Dũng</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img
+                        src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1120&h=350&q=80"
+                        alt="Banner Trekking 3">
+                    <div class="carousel-caption">
+                        <h3>Giày & Phụ Kiện Chống Thấm Chuyên Dụng</h3>
+                        <p>Bảo vệ đôi chân an toàn trên mọi địa hình rừng
+                            núi</p>
+                    </div>
+                </div>
+            </div>
+
+            <a class="left carousel-control" href="#carousel-example-generic"
+                role="button" data-slide="prev">
+                <span class="glyphicon glyphicon-chevron-left"
+                    aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="right carousel-control" href="#carousel-example-generic"
+                role="button" data-slide="next">
+                <span class="glyphicon glyphicon-chevron-right"
+                    aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </a>
+        </div>
+
+        <!-- CONTAINER DANH MỤC & SẢN PHẨM -->
+        <div class="container" style="margin-top: 25px;">
+            <div class="row">
+
+                <!-- CỘT TRÁI: DANH MỤC (Categories) -->
+                <div class="col-sm-4 col-md-3">
+                    <h3>Danh mục</h3>
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <span class="badge">14</span>
+                            Lều cắm trại chống mưa
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">8</span>
+                            Balo leo núi trợ lực
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">5</span>
+                            Giày Trekking cổ cao
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">11</span>
+                            Túi ngủ & Đệm hơi
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">9</span>
+                            Bếp & Đèn pin dã ngoại
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CỘT PHẢI: HIỂN THỊ SẢN PHẨM (Show Products) -->
+                <div class="col-sm-8 col-md-9">
+                    <div class="row" id="danh-muc-san-pham">
+
+                        <!-- Product 1 -->
+                        <div class="col-sm-6 col-md-4">
+                            <div class="thumbnail">
+                                <div class="product-img-box">
+                                    <span class="badge-discount">-20%</span>
+                                    <span class="badge-status">New</span>
+                                    <img
+                                        src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=750&h=600&q=80"
+                                        alt="Lều Naturehike Cloud Up 2P">
+                                    <div class="add-to-cart">
+                                        <a href="ecommerce-status.html"
+                                            class="glyphicon glyphicon-plus-sign"
+                                            data-toggle="tooltip"
+                                            data-placement="top"
+                                            title="Thêm vào giỏ"></a>
+                                    </div>
+                                </div>
+                                <div class="caption">
+                                    <h4
+                                        class="pull-right text-danger">1.200.000đ</h4>
+                                    <h4>
+                                        <a href="ecommerce-detail.html?id=1">Lều
+                                            Naturehike 2P</a>
+                                    </h4>
+                                    <p>
+                                        Lều 2 lớp khung hợp kim nhôm 7001 siêu
+                                        nhẹ 1.8kg, chống thấm PU3000mm.
+                                    </p>
+                                    <div class="deal-status-box">
+                                        <div class="progress deal-progress">
+                                            <div
+                                                class="progress-bar progress-bar-danger"
+                                                role="progressbar"
+                                                aria-valuenow="35"
+                                                aria-valuemin="0"
+                                                aria-valuemax="100"
+                                                style="width: 35%;">
+                                                Đã bán 4
+                                            </div>
+                                        </div>
+                                        <span class="deal-countdown">0 ngày
+                                            02:36:10</span>
+                                    </div>
+                                    <div class="ratings">
+                                        <p class="pull-right">
+                                            <a
+                                                href="ecommerce-detail.html?id=1#comments">15
+                                                reviews</a>
+                                        </p>
+                                        <input class="rating rating-loading"
+                                            value="5" data-min="0" data-max="5"
+                                            data-step="0.5" data-size="xs"
+                                            data-show-clear="false"
+                                            data-show-caption="false" readonly>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col-sm-6 col-md-4">
+                            <div class="thumbnail">
+                                <div class="product-img-box">
+                                    <span class="badge-discount">-15%</span>
+                                    <span
+                                        class="badge-status badge-bestseller">Best
+                                        Seller</span>
+                                    <img
+                                        src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=750&h=600&q=80"
+                                        alt="Balo Trợ Lực Trekking 50L">
+                                    <div class="add-to-cart">
+                                        <a href="ecommerce-status.html"
+                                            class="glyphicon glyphicon-plus-sign"
+                                            data-toggle="tooltip"
+                                            data-placement="top"
+                                            title="Thêm vào giỏ"></a>
+                                    </div>
+                                </div>
+                                <div class="caption">
+                                    <h4
+                                        class="pull-right text-danger">850.000đ</h4>
+                                    <h4>
+                                        <a
+                                            href="ecommerce-detail.html?id=2">Balo
+                                            Trợ Lực 50L</a>
+                                    </h4>
+                                    <p>
+                                        Khung thép trợ lực thoáng khí lưng, vải
+                                        trượt nước, tặng kèm áo mưa balo.
+                                    </p>
+                                    <div class="deal-status-box">
+                                        <div class="progress deal-progress">
+                                            <div
+                                                class="progress-bar progress-bar-danger"
+                                                role="progressbar"
+                                                aria-valuenow="85"
+                                                aria-valuemin="0"
+                                                aria-valuemax="100"
+                                                style="width: 85%;">
+                                                <i
+                                                    class="glyphicon glyphicon-fire"></i>
+                                                Sắp bán hết
+                                            </div>
+                                        </div>
+                                        <span class="deal-countdown">0 ngày
+                                            02:36:10</span>
+                                    </div>
+                                    <div class="ratings">
+                                        <p class="pull-right">
+                                            <a
+                                                href="ecommerce-detail.html?id=2#comments">24
+                                                reviews</a>
+                                        </p>
+                                        <input class="rating rating-loading"
+                                            value="4.5" data-min="0"
+                                            data-max="5" data-step="0.5"
+                                            data-size="xs"
+                                            data-show-clear="false"
+                                            data-show-caption="false" readonly>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-sm-6 col-md-4">
+                            <div class="thumbnail">
+                                <div class="product-img-box">
+                                    <span class="badge-discount">-10%</span>
+                                    <span class="badge-status">New</span>
+                                    <img
+                                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=750&h=600&q=80"
+                                        alt="Giày Trekking Cổ Cao Gore-Tex">
+                                    <div class="add-to-cart">
+                                        <a href="ecommerce-status.html"
+                                            class="glyphicon glyphicon-plus-sign"
+                                            data-toggle="tooltip"
+                                            data-placement="top"
+                                            title="Thêm vào giỏ"></a>
+                                    </div>
+                                </div>
+                                <div class="caption">
+                                    <h4
+                                        class="pull-right text-danger">1.350.000đ</h4>
+                                    <h4>
+                                        <a
+                                            href="ecommerce-detail.html?id=3">Giày
+                                            Trekking Cổ Cao</a>
+                                    </h4>
+                                    <p>
+                                        Đế Vibram bám đá chống trơn trượt cực
+                                        tốt, màng Gore-Tex chống thấm nước.
+                                    </p>
+                                    <div class="deal-status-box">
+                                        <div class="progress deal-progress">
+                                            <div
+                                                class="progress-bar progress-bar-danger"
+                                                role="progressbar"
+                                                aria-valuenow="60"
+                                                aria-valuemin="0"
+                                                aria-valuemax="100"
+                                                style="width: 60%;">
+                                                Đã bán 12
+                                            </div>
+                                        </div>
+                                        <span class="deal-countdown">0 ngày
+                                            05:14:22</span>
+                                    </div>
+                                    <div class="ratings">
+                                        <p class="pull-right">
+                                            <a
+                                                href="ecommerce-detail.html?id=3#comments">19
+                                                reviews</a>
+                                        </p>
+                                        <input class="rating rating-loading"
+                                            value="5" data-min="0" data-max="5"
+                                            data-step="0.5" data-size="xs"
+                                            data-show-clear="false"
+                                            data-show-caption="false" readonly>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!-- Latest compiled and minified JavaScript -->
+        <script
+            src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"
+            integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+            crossorigin="anonymous"></script>
+        <!-- JS thư viện bootstrap-star-rating v4.1.2 + Theme krajee-svg -->
+        <script
+            src="https://cdn.jsdelivr.net/gh/kartik-v/bootstrap-star-rating@4.1.2/js/star-rating.min.js"
+            type="text/javascript"></script>
+        <script
+            src="https://cdn.jsdelivr.net/gh/kartik-v/bootstrap-star-rating@4.1.2/themes/krajee-svg/theme.js"></script>
+    </body>
+</html>

@@ -1,0 +1,202 @@
+button {
+    outline: none;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1e272e;
+}
+
+/* Khung game */
+#container {
+    position: relative;
+    height: 480px;
+    width: 350px;
+    border: 3px solid #fff;
+    border-radius: 8px;
+    background: url('../sprites/bg.png') no-repeat center center;
+    background-size: cover;
+    background-color: #70c5ce;
+    overflow: hidden;
+    margin: 40px auto 20px auto;
+    transition: box-shadow 0.8s ease;
+}
+
+/* Đổi ánh sáng cảnh theo Level */
+#container.level-2 {
+    box-shadow: inset 0 0 90px rgba(230, 126, 34, 0.55);
+}
+
+#container.level-3 {
+    box-shadow: inset 0 0 110px rgba(44, 62, 80, 0.75);
+}
+
+#container.level-4 {
+    box-shadow: inset 0 0 120px rgba(192, 57, 43, 0.75);
+}
+
+/* Hiển thị Level góc trên bên trái */
+#level {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #f1c40f;
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 15;
+}
+
+/* Hiển thị Kỷ lục góc trên bên phải */
+#best_score {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2ecc71;
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 15;
+}
+
+/* Nhân vật Máy bay */
+#bird {
+    position: absolute;
+    background: url('../sprites/bird.png') no-repeat center center;
+    background-size: contain;
+    height: 42px;
+    width: 55px;
+    top: 20%;
+    left: 15%;
+    z-index: 10;
+    transform: scaleX(-1);
+    transition: transform 0.12s ease;
+}
+
+/* Ống khói */
+.pole {
+    position: absolute;
+    height: 160px;
+    width: 60px;
+    background: url('../sprites/pipe.png') repeat-y center;
+    background-size: 100% auto;
+    background-color: #2ecc71;
+    right: -64px;
+    border: 2px solid #000;
+    z-index: 5;
+}
+
+#pole_1 {
+    top: 0;
+    border-top: none;
+}
+
+#pole_2 {
+    bottom: 0;
+    border-bottom: none;
+}
+
+/* ==================== HIỆU ỨNG CỘT PHUN LỬA TRÊN & DƯỚI ==================== */
+.fire_jet {
+    position: absolute;
+    width: 44px;
+    height: 0px;
+    right: -56px;
+    box-shadow: 0 0 18px #ff4500, 0 0 30px #ffae00;
+    z-index: 4;
+    opacity: 0;
+    transition: height 0.2s ease, opacity 0.15s ease;
+}
+
+/* Lửa ống trên: phun ngược từ trên xuống */
+#fire_jet_top {
+    top: 160px;
+    background: linear-gradient(to bottom, #ff0000 0%, #ff6600 50%, #ffee00 90%, rgba(255, 255, 255, 0) 100%);
+    border-radius: 10px 10px 50% 50%;
+}
+
+/* Lửa ống dưới: phun từ dưới lên */
+#fire_jet_bottom {
+    bottom: 160px;
+    background: linear-gradient(to top, #ff0000 0%, #ff6600 50%, #ffee00 90%, rgba(255, 255, 255, 0) 100%);
+    border-radius: 50% 50% 10px 10px;
+}
+
+/* Chiều cao ngọn lửa khi phun (bạn có thể chỉnh 70px tùy ý) */
+.fire_jet.active {
+    height: 30px;
+    opacity: 0.95;
+    animation: flicker 0.12s infinite alternate;
+}
+
+/* Cảnh báo đỏ miệng ống trước khi phun */
+#pole_1.warning {
+    box-shadow: 0 6px 15px #ff3f34;
+    border-bottom: 3px solid #ffdd59;
+}
+
+#pole_2.warning {
+    box-shadow: 0 -6px 15px #ff3f34;
+    border-top: 3px solid #ffdd59;
+}
+
+@keyframes flicker {
+    from {
+        transform: scaleX(0.92);
+    }
+
+    to {
+        transform: scaleX(1.08);
+    }
+}
+
+/* Điểm số */
+#score {
+    font-size: 65px;
+    font-weight: bold;
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 45px;
+    color: rgba(255, 255, 255, 0.85);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+    pointer-events: none;
+    z-index: 12;
+}
+
+/* Nút chơi lại */
+#restart_btn {
+    display: none;
+    margin: 0 auto;
+    padding: 12px 30px;
+    background-color: #e67e22;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Nút bắt đầu */
+#play_btn {
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35);
+    border: 0;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 1px 1px 3px #000;
+    cursor: pointer;
+    z-index: 20;
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Trạng thái đơn hàng - TrekVN Gear</title>
+
+        <!-- Bootstrap 3.3.7 CSS -->
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+            integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+            crossorigin="anonymous">
+        <!-- Optional theme -->
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css"
+            integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp"
+            crossorigin="anonymous">
+
+        <!-- CSS riêng của dự án -->
+        <link rel="stylesheet" href="../BTTT/css/style.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-star-rating/4.1.2/css/star-rating.min.css" />
+
+    </head>
+    <body>
+        <!-- ==================== 1. THANH ĐIỀU HƯỚNG ==================== -->
+        <nav class="navbar navbar-default">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed"
+                        data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1"
+                        aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="ecommerce.html">
+                        <strong><i class="glyphicon glyphicon-tent"></i> TrekVN
+                            Gear</strong>
+                    </a>
+                </div>
+
+                <div class="collapse navbar-collapse"
+                    id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li><a href="ecommerce.html">Trang chủ</a></li>
+                        <li><a href="ecommerce-detail.html?id=1">Chi tiết
+                                SP</a></li>
+                        <li class="active"><a href="ecommerce-status.html">Đơn
+                                hàng <span
+                                    class="sr-only">(current)</span></a></li>
+                    </ul>
+
+                    <!-- Show search textbox in Mobile size -->
+                    <form class="visible-xs-inline-block"
+                        style="margin-top:10px">
+                        <div class="form-group">
+                            <input type="text" class="form-control"
+                                placeholder="Tìm đơn hàng...">
+                        </div>
+                    </form>
+
+                    <!-- Hide search textbox in Mobile size -->
+                    <form class="navbar-form navbar-left hidden-xs">
+                        <div class="form-group">
+                            <input type="text" class="form-control"
+                                placeholder="Tìm đơn hàng...">
+                        </div>
+                        <button type="submit"
+                            class="btn btn-default">Tìm kiếm</button>
+                    </form>
+
+                    <ul class="nav navbar-nav navbar-right">
+                        <li>
+                            <a href="ecommerce-status.html">
+                                <span class="badge pull-right">4</span>
+                                <i
+                                    class="glyphicon glyphicon-shopping-cart"></i>
+                            </a>
+                        </li>
+                        <li><a href="ecommerce-status.html"><i
+                                    class="glyphicon glyphicon-user"></i></a></li>
+                        <li><a href="#" data-toggle="modal"
+                                data-target="#myModal">Đăng nhập</a></li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+
+        <!-- ==================== 2. NỘI DUNG CHÍNH MỤC 2.3 ==================== -->
+        <div class="container" style="margin-top: 25px;">
+            <div class="row">
+
+                <!-- CỘT TRÁI: MANAGE ORDERS -->
+                <div class="col-sm-4 col-md-3">
+                    <h3>Manage Orders</h3>
+                    <div class="list-group">
+                        <a href="#" class="list-group-item active">All Order</a>
+                        <a href="#" class="list-group-item">Manage Feedback</a>
+                        <a href="#" class="list-group-item">My Coupons</a>
+                        <a href="#" class="list-group-item">My Shipping
+                            Address</a>
+                    </div>
+                </div>
+
+                <!-- CỘT PHẢI: ORDERS STATUS -->
+                <div class="col-sm-8 col-md-9">
+                    <h3>Orders Status</h3>
+
+                    <!-- Đơn hàng 1: Track (Đang vận chuyển) -->
+                    <div class="thumbnail" style="padding: 10px;">
+                        <div class="row"
+                            style="display: flex; align-items: center;">
+                            <div class="col-sm-1">
+                                <img class="img-responsive"
+                                    src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Lều 2P" />
+                            </div>
+                            <div class="col-sm-4">
+                                <a href="ecommerce-detail.html?id=1">Lều
+                                    Naturehike Cloud Up 2P</a>
+                            </div>
+                            <div class="col-sm-1">
+                                1
+                            </div>
+                            <div class="col-sm-2">
+                                1.200.000đ
+                            </div>
+                            <div class="col-sm-2">
+                                <button type="button"
+                                    class="btn btn-default btn-sm">Track</button>
+                            </div>
+                            <div class="col-sm-2">
+                                <a href="#">1 Message</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Đơn hàng 2: Completed (Đã hoàn thành) -->
+                    <div class="thumbnail" style="padding: 10px;">
+                        <div class="row"
+                            style="display: flex; align-items: center;">
+                            <div class="col-sm-1">
+                                <img class="img-responsive"
+                                    src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Balo 50L" />
+                            </div>
+                            <div class="col-sm-4">
+                                <a href="ecommerce-detail.html?id=2">Balo Trợ
+                                    Lực Trekking 50L</a>
+                            </div>
+                            <div class="col-sm-1">
+                                1
+                            </div>
+                            <div class="col-sm-2">
+                                850.000đ
+                            </div>
+                            <div class="col-sm-2">
+                                <button type="button"
+                                    class="btn btn-success btn-sm">Completed</button>
+                            </div>
+                            <div class="col-sm-2">
+                                <a href="#">1 Message</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Đơn hàng 3: Cancelled (Đã hủy) -->
+                    <div class="thumbnail" style="padding: 10px;">
+                        <div class="row"
+                            style="display: flex; align-items: center;">
+                            <div class="col-sm-1">
+                                <img class="img-responsive"
+                                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Giày Trekking" />
+                            </div>
+                            <div class="col-sm-4">
+                                <a href="ecommerce-detail.html?id=3">Giày
+                                    Trekking Cổ Cao Gore-Tex</a>
+                            </div>
+                            <div class="col-sm-1">
+                                1
+                            </div>
+                            <div class="col-sm-2">
+                                1.350.000đ
+                            </div>
+                            <div class="col-sm-2">
+                                <button type="button"
+                                    class="btn btn-danger btn-sm">Cancelled</button>
+                            </div>
+                            <div class="col-sm-2">
+                                <a href="#">0 Messages</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Đơn hàng 4: Track -->
+                    <div class="thumbnail" style="padding: 10px;">
+                        <div class="row"
+                            style="display: flex; align-items: center;">
+                            <div class="col-sm-1">
+                                <img class="img-responsive"
+                                    src="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Túi ngủ" />
+                            </div>
+                            <div class="col-sm-4">
+                                <a href="ecommerce-detail.html?id=1">Túi Ngủ
+                                    Lông Vũ
+                                    Dã Ngoại</a>
+                            </div>
+                            <div class="col-sm-1">
+                                2
+                            </div>
+                            <div class="col-sm-2">
+                                900.000đ
+                            </div>
+                            <div class="col-sm-2">
+                                <button type="button"
+                                    class="btn btn-default btn-sm">Track</button>
+                            </div>
+                            <div class="col-sm-2">
+                                <a href="#">1 Message</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Đơn hàng 5: Completed -->
+                    <div class="thumbnail" style="padding: 10px;">
+                        <div class="row"
+                            style="display: flex; align-items: center;">
+                            <div class="col-sm-1">
+                                <img class="img-responsive"
+                                    src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Đèn pin" />
+                            </div>
+                            <div class="col-sm-4">
+                                <a href="ecommerce-detail.html?id=1">Đèn Pin Đội
+                                    Đầu
+                                    Chống Nước</a>
+                            </div>
+                            <div class="col-sm-1">
+                                1
+                            </div>
+                            <div class="col-sm-2">
+                                250.000đ
+                            </div>
+                            <div class="col-sm-2">
+                                <button type="button"
+                                    class="btn btn-success btn-sm">Completed</button>
+                            </div>
+                            <div class="col-sm-2">
+                                <a href="#">1 Message</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /.col-md-9 Orders Status -->
+            </div><!-- /.row -->
+        </div><!-- /.container -->
+
+        <!-- ==================== 3. NHÚNG JAVASCRIPT ==================== -->
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <script
+            src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"
+            integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+            crossorigin="anonymous"></script>
+    </body>
+</html>

@@ -1,0 +1,79 @@
+/* ==================== 1. NHÃN GIẢM GIÁ & TRẠNG THÁI TRÊN ẢNH ==================== */
+.product-img-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-img-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nhãn phần trăm giảm giá ở góc trên bên trái */
+.badge-discount {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #d9534f;
+    color: #fff;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+/* Nhãn New / Best Seller ở góc trên bên phải */
+.badge-status {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #5cb85c;
+    color: #fff;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+.badge-bestseller {
+    background-color: #f0ad4e;
+}
+
+/* ==================== 2. THANH TRẠNG THÁI KHO & ĐẾM NGƯỢC ==================== */
+.deal-status-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 8px 0 10px 0;
+    gap: 8px;
+}
+
+/* Thanh progress bo tròn góc kiểu Tiki */
+.deal-progress {
+    flex: 1;
+    height: 18px;
+    margin-bottom: 0;
+    background-color: #ffdad7;
+    border-radius: 10px;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.deal-progress .progress-bar {
+    min-width: 65px;
+    line-height: 18px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: #ff424e;
+}
+
+/* Chữ đếm ngược thời gian khuyến mãi bên phải */
+.deal-countdown {
+    font-size: 11px;
+    color: #777;
+    white-space: nowrap;
+}

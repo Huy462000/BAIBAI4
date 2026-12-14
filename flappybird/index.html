@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Game Flappy Bird - Cột Phun Lửa Trên & Dưới</title>
+        <link href="css/style.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="container">
+            <span id="level">Level: 1</span>
+            <span id="best_score">Best: 0</span>
+            <div id="bird"></div>
+            <div id="pole_1" class="pole"></div>
+            <div id="pole_2" class="pole"></div>
+            <!-- Ngọn lửa phun từ ống trên xuống & ống dưới lên -->
+            <div id="fire_jet_top" class="fire_jet"></div>
+            <div id="fire_jet_bottom" class="fire_jet"></div>
+            <button id="play_btn">Click vào để chơi<br><small
+                    style="font-size: 14px;">(Nhấn phím Mũi tên xuống ↓ để
+                    bay)</small></button>
+            <span id="score">0</span>
+        </div>
+        <button id="restart_btn">Chơi lại</button>
+
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>

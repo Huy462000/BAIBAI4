@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Chi tiết sản phẩm - TrekVN Gear</title>
+        <!-- Bootstrap -->
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+            integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+            crossorigin="anonymous">
+        <!-- CSS thư viện xZoom -->
+        <link rel="stylesheet" href="https://unpkg.com/xzoom/dist/xzoom.css">
+        <!-- CSS thư viện bootstrap-star-rating -->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-star-rating/4.1.2/css/star-rating.min.css" />
+        <!-- Optional theme -->
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css"
+            integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp"
+            crossorigin="anonymous">
+        <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+        <!-- Liên kết tới file CSS riêng của dự án -->
+        <link rel="stylesheet" href="../BTTT/css/style.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-default">
+            <div class="container-fluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed"
+                        data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1"
+                        aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="ecommerce.html">
+                        <strong><i class="glyphicon glyphicon-tent"></i> TrekVN
+                            Gear</strong>
+                    </a>
+                </div>
+
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse"
+                    id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li><a href="ecommerce.html">Trang chủ</a></li>
+                        <li class="active"><a
+                                href="ecommerce-detail.html?id=1">Chi tiết SP
+                                <span
+                                    class="sr-only">(current)</span></a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle"
+                                data-toggle="dropdown" role="button"
+                                aria-haspopup="true"
+                                aria-expanded="false">Danh mục <span
+                                    class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">Lều cắm trại</a></li>
+                                <li><a href="#">Balo leo núi</a></li>
+                                <li><a href="#">Giày Trekking</a></li>
+                                <li role="separator" class="divider"></li>
+                                <li><a href="#">Túi ngủ & Đèn pin</a></li>
+                                <li role="separator" class="divider"></li>
+                                <li><a href="#">Bếp & Dụng cụ dã ngoại</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Show search textbox in Mobile size -->
+                    <form class="visible-xs-inline-block"
+                        style="margin-top:10px">
+                        <div class="form-group">
+                            <input type="text" class="form-control"
+                                placeholder="Tìm lều, balo, giày...">
+                        </div>
+                    </form>
+
+                    <!-- Hide search textbox in Mobile size -->
+                    <form class="navbar-form navbar-left hidden-xs">
+                        <div class="form-group">
+                            <input type="text" class="form-control"
+                                placeholder="Tìm lều, balo, giày...">
+                        </div>
+                        <button type="submit"
+                            class="btn btn-default">Tìm kiếm</button>
+                    </form>
+                    <ul class="nav navbar-nav navbar-right">
+                        <li>
+                            <a href="ecommerce-status.html">
+                                <span class="badge pull-right">4</span>
+                                <i
+                                    class="glyphicon glyphicon-shopping-cart"></i>
+                            </a>
+                        </li>
+                        <li><a href="ecommerce-status.html"><i
+                                    class="glyphicon glyphicon-user"></i></a></li>
+                        <li><a href="#" data-toggle="modal"
+                                data-target="#myModal">Đăng nhập</a></li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+
+        <!-- CONTAINER DANH MỤC & SẢN PHẨM -->
+        <div class="container" style="margin-top: 25px;">
+            <div class="row">
+
+                <!-- CỘT TRÁI: DANH MỤC (Categories) -->
+                <div class="col-sm-4 col-md-3">
+                    <h3>Danh mục</h3>
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <span class="badge">14</span>
+                            Lều cắm trại chống mưa
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">8</span>
+                            Balo leo núi trợ lực
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">5</span>
+                            Giày Trekking cổ cao
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">11</span>
+                            Túi ngủ & Đệm hơi
+                        </li>
+                        <li class="list-group-item">
+                            <span class="badge">9</span>
+                            Bếp & Đèn pin dã ngoại
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CỘT PHẢI: CHI TIẾT SẢN PHẨM -->
+                <div class="col-sm-8 col-md-9">
+                    <div class="thumbnail">
+                        <div class="row">
+                            <!-- Cột ảnh xZoom -->
+                            <div class="col-sm-6">
+                                <div class="xzoom-container">
+                                    <!-- 1. Ảnh lớn hiển thị mặc định -->
+                                    <img class="xzoom img-responsive"
+                                        id="xzoom-default"
+                                        src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=750&h=600&q=80"
+                                        xoriginal="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1400&q=90"
+                                        style="width: 100%;" />
+
+                                    <!-- 2. Dãy 4 ảnh thu nhỏ bên dưới (gắn id="sp-gallery" để tự đổi theo sản phẩm) -->
+                                    <div class="thumbnails row"
+                                        id="sp-gallery"
+                                        style="margin-top: 10px;">
+                                        <div class="col-xs-3">
+                                            <a
+                                                href="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1400&q=90">
+                                                <img
+                                                    class="xzoom-gallery img-thumbnail img-responsive"
+                                                    src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=300&q=80"
+                                                    xpreview="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=750&h=600&q=80" />
+                                            </a>
+                                        </div>
+                                        <div class="col-xs-3">
+                                            <a
+                                                href="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1400&q=90">
+                                                <img
+                                                    class="xzoom-gallery img-thumbnail img-responsive"
+                                                    src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=300&q=80"
+                                                    xpreview="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=750&h=600&q=80" />
+                                            </a>
+                                        </div>
+                                        <div class="col-xs-3">
+                                            <a
+                                                href="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1400&q=90">
+                                                <img
+                                                    class="xzoom-gallery img-thumbnail img-responsive"
+                                                    src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=300&q=80"
+                                                    xpreview="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=750&h=600&q=80" />
+                                            </a>
+                                        </div>
+                                        <div class="col-xs-3">
+                                            <a
+                                                href="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=1400&q=90">
+                                                <img
+                                                    class="xzoom-gallery img-thumbnail img-responsive"
+                                                    src="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=300&q=80"
+                                                    xpreview="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=750&h=600&q=80" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <!-- Giá sản phẩm nằm góc trên bên phải -->
+                                <h4
+                                    class="pull-right text-danger"
+                                    id="sp-gia">1.200.000đ</h4>
+                                <!-- Tên sản phẩm -->
+                                <h4><a href="#" id="sp-ten">Lều Naturehike Cloud
+                                        Up
+                                        2P</a></h4>
+
+                                <!-- Đoạn văn mô tả ngắn gọn về sản phẩm -->
+                                <p id="sp-mota">
+                                    Lều 2 lớp khung hợp kim nhôm 7001 siêu nhẹ
+                                    chỉ 1.8kg, thiết kế tự đứng chịu gió tốt.
+                                    Vải lều chống thấm nước chỉ số PU3000mm phù
+                                    hợp cho các chuyến trekking núi cao và cắm
+                                    trại qua đêm.
+                                </p>
+                                <!-- Mục 2.2.4 Form: Chọn số lượng, màu sắc, kích thước và nút hành động -->
+                                <form role="form"
+                                    action="ecommerce-status.html">
+                                    <!-- 1. Ô nhập số lượng (Number) -->
+                                    <div class="number form-group">
+                                        <label for="number">Số lượng:</label>
+                                        <input type="number"
+                                            class="input-sm form-control"
+                                            id="number" value="1" min="1"
+                                            max="10" style="width: 80px;" />
+                                    </div>
+
+                                    <!-- 2. Hộp chọn màu sắc (Color) -->
+                                    <div class="form-group">
+                                        <label for="color">Màu sắc:</label>
+                                        <select id="color" class="form-control"
+                                            style="width: 160px;">
+                                            <option>Xanh rêu</option>
+                                            <option>Cam đất</option>
+                                            <option>Xám bạc</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- 3. Nhóm nút chọn kích thước (Size) dùng btn-group -->
+                                    <div class="form-group">
+                                        <label>Kích thước / Size:</label><br>
+                                        <div class="btn-group">
+                                            <button type="button"
+                                                class="btn btn-default">1
+                                                Người</button>
+                                            <button type="button"
+                                                class="btn btn-default active">2
+                                                Người</button>
+                                            <button type="button"
+                                                class="btn btn-default">3
+                                                Người</button>
+                                            <button type="button"
+                                                class="btn btn-default">4
+                                                Người</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- 4. Hai nút hành động (Contact Seller & Add to Cart) -->
+                                    <div class="form-group"
+                                        style="margin-top: 15px;">
+                                        <button type="button"
+                                            class="btn btn-default">Liên hệ
+                                            người bán</button>
+                                        <button type="submit"
+                                            class="btn btn-success"><i
+                                                class="glyphicon glyphicon-shopping-cart"></i>
+                                            Thêm vào giỏ hàng</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- ==================== MỤC 2.2.5: MAKE REVIEWER ==================== -->
+                        <div class="description"
+                            style="margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px;">
+                            <p>
+                                <strong>Thông số kỹ thuật chi tiết:</strong>
+                                Kích thước sử dụng (210 + 60) x 125 x 100 cm.
+                                Kích thước gấp gọn 40 x 13 cm. Bộ sản phẩm bao
+                                gồm: 1 lớp lều trong thoáng khí, 1 lớp phủ ngoài
+                                chống mưa PU3000mm, bộ khung nhôm 7001, 11 cọc
+                                ghim nhôm, dây chằng chống gió và tấm lót đáy
+                                lều đi kèm.
+                            </p>
+                        </div>
+
+                        <!-- Thanh hiển thị số lượt đánh giá và số sao trung bình -->
+                        <div class="ratings" style="margin: 15px 0;">
+                            <p class="pull-right">3 reviews</p>
+                            <input class="rating rating-loading" value="5"
+                                data-min="0" data-max="5" data-step="0.5"
+                                data-size="xs" data-show-clear="false"
+                                data-show-caption="false" readonly>
+                        </div>
+
+                        <!-- Khung xám (well) chứa nút bấm viết đánh giá -->
+                        <div class="well" id="comments">
+                            <div class="text-right">
+                                <a class="btn btn-success">Leave a Review</a>
+                            </div>
+
+                            <!-- ==================== MỤC 2.2.6: COMMENTS ==================== -->
+                            <hr>
+                            <!-- Bình luận 1 -->
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <span class="pull-right">1 ngày trước</span>
+                                    <input class="rating rating-loading"
+                                        value="5" data-min="0" data-max="5"
+                                        data-step="0.5" data-size="xs"
+                                        data-show-clear="false"
+                                        data-show-caption="false" readonly>
+                                    <strong>Minh Hoàng</strong>
+                                    <p>Lều dựng cực kỳ nhanh, hôm trước mình đi
+                                        Tà Năng gặp mưa lớn ban đêm nhưng bên
+                                        trong vẫn khô ráo hoàn toàn.</p>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <!-- Bình luận 2 -->
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <span class="pull-right">3 ngày trước</span>
+                                    <input class="rating rating-loading"
+                                        value="4.5" data-min="0" data-max="5"
+                                        data-step="0.5" data-size="xs"
+                                        data-show-clear="false"
+                                        data-show-caption="false" readonly>
+                                    <strong>Thu Thảo</strong>
+                                    <p>Trọng lượng nhẹ đúng như mô tả, bỏ vừa
+                                        gọn trong balo 50L. Shop đóng gói cẩn
+                                        thận và giao hàng rất nhanh.</p>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <!-- Bình luận 3 -->
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <span class="pull-right">1 tuần trước</span>
+                                    <input class="rating rating-loading"
+                                        value="5" data-min="0" data-max="5"
+                                        data-step="0.5" data-size="xs"
+                                        data-show-clear="false"
+                                        data-show-caption="false" readonly>
+                                    <strong>Quốc Bảo</strong>
+                                    <p>Khung nhôm chắc chắn, không gian bên
+                                        trong đủ cho 2 người nằm thoải mái kèm
+                                        để balo ở mái hiên phía trước.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>Sản phẩm khác</h3>
+                    <div class="row" id="san-pham-goi-y"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!-- Latest compiled and minified JavaScript -->
+        <script
+            src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"
+            integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+            crossorigin="anonymous"></script>
+        <!-- JS thư viện xZoom & bootstrap-star-rating -->
+        <script src="https://unpkg.com/xzoom/dist/xzoom.min.js"></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-star-rating/4.1.2/js/star-rating.min.js"></script>
+        <script>
+            $(document).ready(function() {
+                // Tự động lấy 3 thẻ sản phẩm đầu tiên từ file ecommerce.html đổ vào mục 2.2.7
+                $("#san-pham-goi-y").load("ecommerce.html #danh-muc-san-pham > .col-sm-6:lt(3)");
+
+                // 1. Kho dữ liệu đầy đủ 4 ảnh cho từng sản phẩm (id: 1, 2, 3)
+                var danhSachSP = {
+                    "1": {
+                        ten: "Lều Naturehike Cloud Up 2P",
+                        gia: "1.200.000đ",
+                        mota: "Lều 2 lớp khung hợp kim nhôm 7001 siêu nhẹ chỉ 1.8kg, thiết kế tự đứng chịu gió tốt. Vải lều chống thấm nước chỉ số PU3000mm phù hợp cho các chuyến trekking núi cao và cắm trại qua đêm.",
+                        gallery: [
+                            {
+                                thumb: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=1600&q=90"
+                            }
+                        ]
+                    },
+                    "2": {
+                        ten: "Balo Trợ Lực Trekking 50L",
+                        gia: "850.000đ",
+                        mota: "Khung thép trợ lực thoáng khí lưng, vải trượt nước cao cấp, tặng kèm áo mưa trùm balo chuyên dụng cho các chuyến leo núi dài ngày.",
+                        gallery: [
+                            {
+                                thumb: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1501554728187-ce583db33af7?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1501554728187-ce583db33af7?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1501554728187-ce583db33af7?auto=format&fit=crop&w=1600&q=90"
+                            }
+                        ]
+                    },
+                    "3": {
+                        ten: "Giày Trekking Cổ Cao Gore-Tex",
+                        gia: "1.350.000đ",
+                        mota: "Đế Vibram bám đá chống trơn trượt cực tốt, màng Gore-Tex chống thấm nước tuyệt đối và bảo vệ cổ chân khi di chuyển địa hình gồ ghề.",
+                        gallery: [
+                            {
+                                thumb: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1600&q=90"
+                            },
+                            {
+                                thumb: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=300&q=80",
+                                preview: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=750&h=600&q=80",
+                                original: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1600&q=90"
+                            }
+                        ]
+                    }
+                };
+
+                // 2. Đọc tham số ?id=... trên thanh địa chỉ trình duyệt
+                var urlParams = new URLSearchParams(window.location.search);
+                var id = urlParams.get('id') || "1";
+
+                // 3. Thay đổi thông tin + toàn bộ 4 ảnh gallery trước khi chạy xZoom
+                if (danhSachSP[id]) {
+                    var sp = danhSachSP[id];
+                    $("#sp-ten").text(sp.ten);
+                    $("#sp-gia").text(sp.gia);
+                    $("#sp-mota").text(sp.mota);
+                    $("#xzoom-default").attr("src", sp.gallery[0].preview).attr("xoriginal", sp.gallery[0].original);
+
+                    var galleryHtml = "";
+                    $.each(sp.gallery, function(index, item) {
+                        galleryHtml += '<div class="col-xs-3">' +
+                            '<a href="' + item.original + '">' +
+                                '<img class="xzoom-gallery img-thumbnail img-responsive" src="' + item.thumb + '" xpreview="' + item.preview + '" />' +
+                            '</a>' +
+                        '</div>';
+                    });
+                    $("#sp-gallery").html(galleryHtml);
+                }
+
+                // 4. Kích hoạt xZoom SAU khi đã thay đủ 4 ảnh của sản phẩm
+                $(".xzoom, .xzoom-gallery").xzoom({ zoomWidth: 400, tint: "#333", Xoffset: 15 });
+            });
+        </script>
+    </body>
+</html>
